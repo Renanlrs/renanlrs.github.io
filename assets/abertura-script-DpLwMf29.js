@@ -1,4 +1,4 @@
-import{a as e,r as t}from"./marca-B_-oZS7h.js";var{vermelho:n,ouro:r,creme:i}=t.cores,a=`
+import{a as e,r as t}from"./marca-CmBGVO0B.js";var{vermelho:n,ouro:r,creme:i}=t.cores,a=`
 #mp-abertura { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #0d0203; transition: opacity 450ms ease; padding: 24px }
 #mp-abertura.saindo { opacity: 0; pointer-events: none }
 #mp-abertura .fundo { position: absolute; inset: 0; background: radial-gradient(58% 46% at 50% 42%, rgba(${e(n)},.5), transparent 70%), radial-gradient(36% 28% at 64% 60%, rgba(${e(r)},.16), transparent 70%) }
